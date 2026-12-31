@@ -1,0 +1,3 @@
+This is Feature B.
+Working on a new feature.
+Feature B development started.
